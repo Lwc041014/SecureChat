@@ -1,0 +1,57 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "生成证书（首次）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/chat.py",
+      "console": "integratedTerminal",
+      "args": [
+        "init"
+      ]
+    },
+    {
+      "name": "服务端",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/chat.py",
+      "console": "integratedTerminal",
+      "args": [
+        "server"
+      ]
+    },
+    {
+      "name": "客户端",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/chat.py",
+      "console": "integratedTerminal",
+      "args": [
+        "client"
+      ]
+    },
+    {
+      "name": "查看服务端记录",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/chat.py",
+      "console": "integratedTerminal",
+      "args": [
+        "view",
+        "server"
+      ]
+    },
+    {
+      "name": "查看客户端记录",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/chat.py",
+      "console": "integratedTerminal",
+      "args": [
+        "view",
+        "client"
+      ]
+    }
+  ]
+}
